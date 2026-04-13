@@ -1,0 +1,43 @@
+[Visa Dispute Resolution Team]
+[Global Dispute Operations]
+[Date: 2026-04-10]
+
+CASE REFERENCE HEADER
+
+Dispute Reference: DIS-20260410141522-SAMPLE01
+Transaction Reference: TXN-20260410-SAMPLE
+Dispute Type: FRAUD
+Date: 2026-04-10
+
+SUMMARY OF DISPUTE
+
+This dispute concerns a transaction of USD 2,850.00, processed on 2026-04-10, between the cardholder and Expedia Group LLC (Risk Score: 68/100). The cardholder has filed a dispute claiming the transaction was unauthorized. After reviewing the evidence, we have made a final decision to REJECT the dispute.
+
+APPLICABLE REGULATORY FRAMEWORK
+
+Pursuant to the Visa Chargeback Reason Code Taxonomy, specifically 10.4 — Other Fraud — Card Absent Environment (GLOBAL), the following regulations apply to this dispute type and jurisdiction:
+
+* Evidence Required: AVS match, CVV2 match, 3DS authentication, device fingerprint, delivery confirmation to cardholder billing address
+* Compelling Evidence 3.0: Two prior undisputed transactions at same merchant within 120–365 days matching device/IP/shipping address
+* Chargeback Time Limit: 120 calendar days
+* Merchant Response Window: 30 days
+
+EVIDENCE ANALYSIS
+
+The authorization signals and risk factors indicate a high risk of fraud. The key risk signals fired include Velocity Flag Triggered, CVV No Match, AVS No Match, Three Ds Failed, Entry Mode Cnp, Dispute Type Fraud, Amount High >1000, and Merchant Risk Very High. The authorization signals show a NO_MATCH for CVV, 3DS status as FAILED, and a TRIGGERED velocity flag. The merchant has failed to provide sufficient evidence to support the transaction, including a valid AVS match and CVV2 match.
+
+DECISION AND JUSTIFICATION
+
+Based on the evidence analysis, we have made a final decision to REJECT the dispute. The dispute does not meet the burden of proof as required by the Visa Chargeback Reason Code Taxonomy, specifically 10.4 — Other Fraud — Card Absent Environment (GLOBAL). The merchant has failed to provide the required evidence, including a valid AVS match, CVV2 match, 3DS authentication, device fingerprint, and delivery confirmation to the cardholder billing address.
+
+REQUIRED ACTION AND TIMELINE
+
+The merchant must provide a response within 30 days, as per the Chargeback Time Limit specified in the Visa Chargeback Reason Code Taxonomy. The merchant must provide the required evidence to support the transaction, including a valid AVS match, CVV2 match, 3DS authentication, device fingerprint, and delivery confirmation to the cardholder billing address. If the merchant fails to provide the required evidence, the dispute will be considered closed.
+
+CLOSING
+
+Please note that this decision is final and binding. If you have any questions or concerns, please contact us at [Visa Dispute Resolution Team, Global Dispute Operations]. For all future correspondence, please reference the case number DIS-20260410141522-SAMPLE01.
+
+Sincerely,
+
+Visa Dispute Resolution Team, Global Dispute Operations

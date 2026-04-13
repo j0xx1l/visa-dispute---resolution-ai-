@@ -1,0 +1,49 @@
+Visa Dispute Resolution Team
+Global Dispute Operations
+Date: 10 April 2026
+
+─────────────────────────────────────────────────────────────
+Subject: Dispute Resolution – Case ID: DIS-20260410141522-SAMPLE01
+─────────────────────────────────────────────────────────────
+
+Dear Valued Customer,
+
+We have completed our thorough review of your disputed transaction of USD 2,850.00 at Expedia Group LLC.
+
+After careful evaluation of all available information, we regret to inform you that your dispute has been declined.
+
+─────────────────────────────────────────────────────────────
+Reason for Decision
+─────────────────────────────────────────────────────────────
+
+We understand that you have disputed this transaction as fraudulent, but our review of the evidence shows that the security verification failed and the payment authentication could not be completed. Additionally, the merchant has not provided the required documentation to support the transaction.
+
+─────────────────────────────────────────────────────────────
+Key Points Considered
+─────────────────────────────────────────────────────────────
+
+  • The security verification failed because the card verification value did not match the cardholder's information.
+  • The payment authentication could not be completed because the cardholder did not complete the 3D Secure authentication process.
+  • The merchant has not provided sufficient evidence to support the transaction, including a signed receipt, delivery proof, and cardholder ID verification.
+
+─────────────────────────────────────────────────────────────
+Regulatory Basis
+─────────────────────────────────────────────────────────────
+
+This decision is based on the Visa Chargeback Reason Code Taxonomy, specifically Section 10.4 — Other Fraud — Card Absent Environment (GLOBAL), which requires cardholders to provide compelling evidence to dispute transactions as fraudulent.
+
+─────────────────────────────────────────────────────────────
+Next Steps
+─────────────────────────────────────────────────────────────
+
+If you believe this decision is incorrect or you have additional supporting documentation, you may submit it within the allowed dispute window. Please contact us referencing your Case ID: DIS-20260410141522-SAMPLE01.
+
+We appreciate your patience during this review process and remain committed to resolving all disputes fairly and in accordance with applicable regulations.
+
+Sincerely,
+
+Visa Dispute Resolution Team
+Global Dispute Operations
+─────────────────────────────────────────────────────────────
+Reference: DIS-20260410141522-SAMPLE01  |  Date Issued: 10 April 2026
+─────────────────────────────────────────────────────────────

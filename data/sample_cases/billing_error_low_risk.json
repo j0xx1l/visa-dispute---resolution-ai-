@@ -1,0 +1,78 @@
+{
+  "_comment": "Sample low-risk BILLING_ERROR dispute case — should result in APPROVE",
+  "dispute_id": "DIS-20260407092233-B5C6D7E8",
+  "transaction_id": "TXN-20260407-J1K2L3M4",
+  "merchant_name": "Netflix Inc.",
+  "amount": 45.00,
+  "currency": "USD",
+  "dispute_type": "BILLING_ERROR",
+  "priority": "LOW",
+  "status": "COMPLETED",
+  "created_at": "2026-04-07T09:22:33Z",
+  "merchant_region": "US",
+  "decision": "APPROVE",
+  "risk_score": 1.2,
+  "processing_time_ms": 58.3,
+  "transaction": {
+    "transaction_id": "TXN-20260407-J1K2L3M4",
+    "amount": 45.00,
+    "currency": "USD",
+    "date": "2026-04-07",
+    "merchant_name": "Netflix Inc.",
+    "dispute_type": "BILLING_ERROR",
+    "description": "Cardholder was charged $45.00 but their subscription plan is $15.99/month. Overcharge of $29.01 not authorized.",
+    "submitted_at": "2026-04-07T09:22:33Z"
+  },
+  "authorization": {
+    "auth_id": "AUTH-20260407092215-N5O6P7Q8",
+    "transaction_id": "TXN-20260407-J1K2L3M4",
+    "entry_mode": "CNP",
+    "avs_result": "MATCH",
+    "cvv_match": "MATCH",
+    "three_ds_status": "AUTHENTICATED",
+    "velocity_flag": false,
+    "source": "synthetic"
+  },
+  "merchant": {
+    "merchant_id": "MER-005",
+    "name": "Netflix Inc.",
+    "category": "Streaming",
+    "region": "US",
+    "dispute_rate_pct": 0.4,
+    "win_rate_pct": 88.0,
+    "avg_response_days": 0.8,
+    "risk_score": 10
+  },
+  "cardholder": {
+    "cardholder_id": "CH-0004",
+    "full_name": "Sarah Johnson",
+    "age": 38,
+    "region": "West Coast, USA",
+    "dispute_frequency": 0,
+    "risk_profile": "LOW",
+    "avg_transaction_value": 670.00
+  },
+  "hybrid_scores": {
+    "rule_score": 0.0,
+    "rule_score_pct": 0.0,
+    "fired_rules": [],
+    "rule_details": {},
+    "xgb_score": 1.3,
+    "iso_score": 7.3,
+    "ai_ensemble_score": 3.1,
+    "ai_score_norm": 0.031,
+    "ai_score_pct": 3.1,
+    "final_score": 0.0124,
+    "final_score_pct": 1.2,
+    "decision": "APPROVE",
+    "hybrid_confidence": "HIGH",
+    "adjustments": [],
+    "weights": {
+      "rule": 0.60,
+      "ai": 0.40,
+      "xgboost_in_ai": 0.70,
+      "isoforest_in_ai": 0.30
+    },
+    "model_version": "2.0"
+  }
+}

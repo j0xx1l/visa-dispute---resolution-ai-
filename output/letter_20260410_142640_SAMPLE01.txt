@@ -1,0 +1,62 @@
+[Visa Dispute Resolution Team]
+[Global Dispute Operations]
+[Date: 2026-04-10]
+
+CASE REFERENCE HEADER
+
+Dispute Reference: DIS-20260410141522-SAMPLE01
+Transaction Reference: TXN-20260410-SAMPLE
+Dispute Type: FRAUD
+
+SUMMARY OF DISPUTE
+
+This dispute concerns a transaction of USD 2,850.00, dated 2026-04-10, between the cardholder and Expedia Group LLC (Risk Score: 68/100). The cardholder has disputed this transaction as unauthorized, citing concerns of fraud. After thorough review and analysis, we have made a final decision to REJECT this dispute.
+
+APPLICABLE REGULATORY FRAMEWORK
+
+Pursuant to Regulation E, 12 CFR §1005.11(c)(2)(ii), we have reviewed the applicable regulatory framework for this dispute type and jurisdiction. Specifically, we have considered the following regulations:
+
+* Visa Chargeback Reason Code Taxonomy — 10.4 — Other Fraud — Card Absent Environment (GLOBAL)
+* Visa Chargeback Reason Code Taxonomy — === VISA COMPELLING EVIDENCE 3.0 (CE3.0) === (GLOBAL)
+
+EVIDENCE ANALYSIS
+
+Our analysis of the authorization signals and risk factors reveals the following:
+
+* The transaction was processed as a card-not-present (CNP) transaction, which is a high-risk environment.
+* The CVV result was NO_MATCH, indicating a potential security risk.
+* The 3DS status was FAILED, which suggests that the transaction may not have been properly authenticated.
+* The velocity flag was TRIGGERED, indicating a high-risk transaction velocity.
+* The merchant risk was Very High, which further supports the high-risk nature of this transaction.
+
+In accordance with the Visa Chargeback Reason Code Taxonomy — 10.4 — Other Fraud — Card Absent Environment (GLOBAL), we require the merchant to provide evidence that the transaction was authorized, including:
+
+* AVS match
+* CVV2 match
+* 3DS authentication
+* Device fingerprint
+* Delivery confirmation to cardholder billing address
+
+DECISION AND JUSTIFICATION
+
+We have made a final decision to REJECT this dispute. The reasons for this decision are as follows:
+
+* The transaction was processed as a card-not-present (CNP) transaction, which is a high-risk environment.
+* The CVV result was NO_MATCH, indicating a potential security risk.
+* The 3DS status was FAILED, which suggests that the transaction may not have been properly authenticated.
+* The merchant has failed to provide sufficient evidence to support the authorization of this transaction.
+
+REQUIRED ACTION AND TIMELINE
+
+The merchant must provide a response within the 30-day response window, as specified in the Visa Chargeback Reason Code Taxonomy — 10.4 — Other Fraud — Card Absent Environment (GLOBAL). The merchant must provide the required evidence to support the authorization of this transaction. If the merchant fails to provide sufficient evidence, the dispute will be considered closed.
+
+To contact us, please reach out to the Visa Dispute Resolution Team at [Global Dispute Operations]. Please reference the case number DIS-20260410141522-SAMPLE01 for all correspondence.
+
+CLOSING
+
+This letter serves as formal notice of our decision regarding this dispute. We appreciate your cooperation and look forward to resolving this matter amicably.
+
+Sincerely,
+
+Visa Dispute Resolution Team
+Global Dispute Operations

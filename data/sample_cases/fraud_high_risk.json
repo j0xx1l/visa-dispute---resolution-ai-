@@ -1,0 +1,100 @@
+{
+  "_comment": "Sample high-risk FRAUD dispute case — matches output format of existing dispute_service.py",
+  "dispute_id": "DIS-20260407141522-A1B2C3D4",
+  "transaction_id": "TXN-20260407-E5F6G7H8",
+  "merchant_name": "Expedia Group LLC",
+  "amount": 2850.00,
+  "currency": "USD",
+  "dispute_type": "FRAUD",
+  "priority": "HIGH",
+  "status": "COMPLETED",
+  "created_at": "2026-04-07T14:15:22Z",
+  "merchant_region": "US",
+  "decision": "REJECT",
+  "risk_score": 98.3,
+  "processing_time_ms": 71.4,
+  "transaction": {
+    "transaction_id": "TXN-20260407-E5F6G7H8",
+    "amount": 2850.00,
+    "currency": "USD",
+    "date": "2026-04-07",
+    "merchant_name": "Expedia Group LLC",
+    "dispute_type": "FRAUD",
+    "description": "Cardholder reports they did not make this booking. Transaction appeared on statement without any travel purchase by cardholder.",
+    "submitted_at": "2026-04-07T14:15:22Z"
+  },
+  "authorization": {
+    "auth_id": "AUTH-20260407141512-F9G0H1I2",
+    "transaction_id": "TXN-20260407-E5F6G7H8",
+    "entry_mode": "CNP",
+    "avs_result": "NO_MATCH",
+    "cvv_match": "NO_MATCH",
+    "three_ds_status": "FAILED",
+    "velocity_flag": true,
+    "source": "database"
+  },
+  "merchant": {
+    "merchant_id": "MER-001",
+    "name": "Expedia Group LLC",
+    "category": "Travel",
+    "region": "US",
+    "dispute_rate_pct": 2.8,
+    "win_rate_pct": 42.0,
+    "avg_response_days": 3.1,
+    "risk_score": 68
+  },
+  "cardholder": {
+    "cardholder_id": "CH-0005",
+    "full_name": "Lukas Müller",
+    "age": 41,
+    "region": "Germany",
+    "dispute_frequency": 5,
+    "risk_profile": "HIGH",
+    "avg_transaction_value": 2400.00
+  },
+  "hybrid_scores": {
+    "rule_score": 1.0,
+    "rule_score_pct": 100.0,
+    "fired_rules": [
+      "amount_high_>1000",
+      "dispute_type_FRAUD",
+      "velocity_flag_triggered",
+      "cvv_no_match",
+      "avs_no_match",
+      "three_ds_failed",
+      "entry_mode_cnp",
+      "merchant_risk_very_high",
+      "cardholder_freq_very_high",
+      "cardholder_risk_profile_high"
+    ],
+    "rule_details": {
+      "amount_high_>1000": 12,
+      "dispute_type_FRAUD": 8,
+      "velocity_flag_triggered": 18,
+      "cvv_no_match": 16,
+      "avs_no_match": 12,
+      "three_ds_failed": 10,
+      "entry_mode_cnp": 6,
+      "merchant_risk_very_high": 10,
+      "cardholder_freq_very_high": 8,
+      "cardholder_risk_profile_high": 4
+    },
+    "xgb_score": 99.96,
+    "iso_score": 100.0,
+    "ai_ensemble_score": 99.99,
+    "ai_score_norm": 1.0,
+    "ai_score_pct": 100.0,
+    "final_score": 0.9999,
+    "final_score_pct": 100.0,
+    "decision": "REJECT",
+    "hybrid_confidence": "HIGH",
+    "adjustments": [],
+    "weights": {
+      "rule": 0.60,
+      "ai": 0.40,
+      "xgboost_in_ai": 0.70,
+      "isoforest_in_ai": 0.30
+    },
+    "model_version": "2.0"
+  }
+}

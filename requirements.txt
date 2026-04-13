@@ -1,0 +1,53 @@
+# =============================================================
+# Visa Legal RAG — FREE Stack Requirements
+# LLM: Groq API (LLaMA 3.1 — free tier, no GPU needed)
+# Embeddings: all-MiniLM-L6-v2 (384-dim, 80 MB, CPU-only)
+# Vector DB: FAISS (local flat index, no server needed)
+# Orchestration: LlamaIndex (open-source RAG framework)
+#
+# WHY THESE OVER THE ORIGINAL CHOICES:
+#   Groq   : Free API, 14,400 req/day, LLaMA 3.1 8B/70B,
+#             ~200–500 tokens/sec (fastest free inference)
+#   MiniLM : 80 MB vs 1.3 GB (bge-large), CPU in < 1 sec,
+#             384-dim — sufficient for chunk retrieval on 5k docs
+#   FAISS  : Zero server, flat file on disk, < 10 MB for 5k chunks,
+#             loads in ~100ms, pure numpy dot-product search
+#   LlamaIndex: Built-for-RAG framework, manages chunk storage,
+#             retrieval, prompt injection — fewer moving parts
+# =============================================================
+
+# ── Document loading ──────────────────────────────────────────
+pypdf==4.3.1
+requests==2.32.3
+beautifulsoup4==4.12.3
+lxml==5.2.2
+tqdm==4.66.4
+python-dotenv==1.0.1
+
+# ── Embeddings (CPU-only, 80 MB download) ─────────────────────
+sentence-transformers==3.0.1
+# torch CPU build — avoids 2 GB GPU download
+torch==2.3.1+cpu ; sys_platform != "darwin"
+torch==2.3.1     ; sys_platform == "darwin"
+--extra-index-url https://download.pytorch.org/whl/cpu
+
+# ── Vector database (local flat file, no server) ──────────────
+faiss-cpu==1.8.0
+numpy==1.26.4
+
+# ── LLM (Groq free tier — LLaMA 3.1) ─────────────────────────
+groq==0.9.0
+
+# ── RAG orchestration (LlamaIndex core only) ──────────────────
+llama-index-core==0.10.59
+llama-index-embeddings-huggingface==0.2.3
+llama-index-vector-stores-faiss==0.1.2
+
+# ── API server (optional — to connect to dispute pipeline) ────
+fastapi==0.111.0
+uvicorn==0.29.0
+pydantic==2.7.1
+
+# ── Testing ───────────────────────────────────────────────────
+pytest==8.2.2
+rich==13.7.1

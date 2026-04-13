@@ -1,0 +1,53 @@
+[Visa Dispute Resolution Team]
+[Global Dispute Operations]
+[Date: 2026-04-10]
+
+CASE REFERENCE HEADER
+
+Dispute Reference: DIS-20260410141522-SAMPLE01
+Transaction Reference: TXN-20260410-SAMPLE
+Dispute Type: FRAUD
+
+SUMMARY OF DISPUTE
+
+This dispute concerns a transaction of USD 2,850.00, processed on 2026-04-10, between the cardholder and Expedia Group LLC (Risk Score: 68/100). The cardholder has disputed this transaction as FRAUD. After thorough review, we have made a FINAL DECISION to REJECT this dispute.
+
+APPLICABLE REGULATORY FRAMEWORK
+
+Pursuant to the Visa Chargeback Reason Code Taxonomy, specifically Section 10.4 — Other Fraud — Card Absent Environment (GLOBAL), the following regulations apply to this dispute type and jurisdiction:
+
+* Evidence Required: AVS match, CVV2 match, 3DS authentication, device fingerprint, delivery confirmation to cardholder billing address
+* Compelling Evidence 3.0: Two prior undisputed transactions at same merchant within 120–365 days matching device/IP/shipping address
+* Chargeback Time Limit: 120 calendar days
+* Merchant Response Window: 30 days
+
+EVIDENCE ANALYSIS
+
+The authorization signals and risk factors indicate a high risk of FRAUD. Specifically:
+
+* The CVV result was NO_MATCH, indicating that the card verification value did not match the cardholder's information.
+* The 3DS status was FAILED, indicating that the cardholder did not complete the 3D Secure authentication process.
+* The velocity flag was TRIGGERED, indicating that the transaction velocity exceeded the threshold.
+* The merchant risk was Very High, indicating that the merchant has a high risk profile.
+
+The merchant has failed to provide sufficient evidence to support the transaction, including a signed receipt, delivery proof, and cardholder ID verification.
+
+DECISION AND JUSTIFICATION
+
+Based on the evidence analysis, we have made a FINAL DECISION to REJECT this dispute. The cardholder has failed to meet the burden of proof required to dispute this transaction as FRAUD. Specifically:
+
+* The cardholder has not provided sufficient evidence to support the claim of FRAUD, including a signed receipt, delivery proof, and cardholder ID verification.
+* The merchant has failed to provide two prior undisputed transactions at the same merchant within 120–365 days matching device/IP/shipping address, as required by Compelling Evidence 3.0.
+* The transaction was processed in a card-not-present environment, which increases the risk of FRAUD.
+
+REQUIRED ACTION AND TIMELINE
+
+The merchant must provide a response within 30 days, as per the Chargeback Time Limit. The merchant must provide sufficient evidence to support the transaction, including a signed receipt, delivery proof, and cardholder ID verification. If the merchant fails to provide sufficient evidence, the cardholder may be entitled to a chargeback.
+
+CLOSING
+
+Please note that this decision is FINAL and binding. If you have any questions or concerns, please contact us at [Visa Dispute Resolution Team, Global Dispute Operations]. For correspondence, please reference the case number DIS-20260410141522-SAMPLE01.
+
+Sincerely,
+
+Visa Dispute Resolution Team, Global Dispute Operations
